@@ -1,0 +1,8 @@
+bash CREATE_AND_PUSH.sh
+# or manually:
+python3 HIVE.py cycle
+git init; git add HIVE.py README.md SWARMS.md .github/workflows/hive.yml
+git commit -m "Hive: 14 swarms, unique objectives, continuous development — HIVE-001 approved 2026-12-04"
+git branch -M main
+gh repo create snowphamtom/hive --public --source=. --remote=origin --push
+# If repo already exists: git remote add origin https://github.com/snowphamtom/hive.git; git push -u origin main
