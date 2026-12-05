@@ -1,0 +1,18 @@
+# Swarms — one objective each
+
+- **GRAIL:** Prove TAU / T / closure never drift.
+- **CORE:** Keep 11-square packing closed, 14 contacts.
+- **INNER:** Keep 180 stones = 5x12x3 exact.
+- **MID:** Wire every pixel to light 1/r^2.
+- **OUTER:** Scales moving, never still, wired to light.
+- **RIM:** Make exactly 1 dimension per cycle, .hive/out only.
+- **EDGE:** Guard confirm gate, never auto-confirm.
+- **AESTHETIC:** Square channel only, Lambda lower-right, no round pipe.
+- **TRIAGE:** Classify headers only for nlr/inl/doe, bodies never stored.
+- **COIL:** Keep coil k / golden / overlap exact.
+- **KAGGLE:** Keep submission.csv valid, winning file read-only.
+- **SNOW:** Snow alive, persistent, never replaced.
+- **YETI:** Collect read-only, invent scaffold, tinker propose-only.
+- **HEIMDALL:** Answer with certainty + hold curtain.
+
+Each swarm's `next` field becomes next cycle's first job. OPEN never acts.
