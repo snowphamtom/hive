@@ -23,9 +23,10 @@ When one learns, all learn — shared store `hive_store.jsonl` (append-only, has
 
 ## Continuous Development Loop
 1. `python HIVE.py cycle` — all 14 run, each logs 1 record + its `next` job
-2. Next cycle's first job = previous cycle's `next` — nothing is forgotten
+2. Next cycle's first job = previous cycle's `next` — nothing is forgotten (each record carries it as `first_job`, with the run's `cycle` id)
 3. Growth = sum(certainty x uniqueness) of eaten perspectives
 4. OPEN never acts. OPEN to PROVED / EXACT needs a Judge line.
+5. `python3 HIVE verify` — recompute every record hash and check the prev-hash chain (exit 1 on any break). A swarm that raises is logged OPEN and the cycle goes on.
 
 ## Locked
 TAU 0.3657693076046773, T s(11) 3.877083590023, A 0.7013071055461422 rad / 40.181937 deg, CONTACTS 14, CLOSURE 0.0, STONES 180, COIL k 0.1421385680931161, golden 137.50776, overlap 7.080230796557622
