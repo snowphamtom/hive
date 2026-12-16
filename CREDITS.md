@@ -5,3 +5,4 @@ Outside sources that shaped this repo, with license and commit. Ideas only; all 
 - Carry-forward handoff (each swarm's last `next` becomes its `first_job`): idea after https://github.com/langchain-ai/langgraph-swarm-py (MIT), commit 794fdb2d970ad4ade931b853498182163553d900.
 - One cycle id on every record of a run: idea after https://github.com/openai/openai-agents-python (MIT), commit 27255a638b5075005cc2ce20d6256202713b693a (one trace id groups a run's spans).
 - Prev-hash chain + `verify` command: same pattern as snowphamtom/swarm's ledger.
+- `AGENTS.md` (authority/boundaries section, pointing to sources instead of repeating them, closest-`AGENTS.md`-wins note): ideas after https://github.com/agentskills/agentskills (Apache-2.0) `AGENTS.md`, commit 83021e2be457a9b6679148719c1f6074f0ad975e, and https://github.com/code-yeongyu/pi-nested-agents-md (MIT), commit 2b2652f0123b36450150e9a653f4f23ed9223228. Written fresh.
