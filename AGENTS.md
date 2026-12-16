@@ -19,9 +19,10 @@ All of these were run on 2026-12-15 CT from a scratch copy, and every one exited
 | List swarms | `python3 HIVE list` | 0 |
 | Run one cycle (appends to `./hive_store.jsonl`) | `python3 HIVE cycle` | 0 |
 | Verify every record hash and the prev-hash chain | `python3 HIVE verify` | 0 |
+| Latest label, cycle, ms and handoff per swarm | `python3 HIVE status` | 0 |
 | Syntax check | `python3 -m py_compile HIVE` | 0 |
 
-`python3 HIVE verify` exits 1 if any record or link is broken.
+`python3 HIVE verify` exits 1 if any record or link is broken. Each swarm has a time budget (`HIVE_SWARM_TIMEOUT`, default 10 s); a swarm that overruns is logged OPEN "timeout" and the cycle goes on.
 
 ## Before you commit
 1. In a scratch copy, run `python3 HIVE cycle && python3 HIVE verify`. Both should exit 0.

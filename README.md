@@ -27,6 +27,7 @@ When one learns, all learn — shared store `hive_store.jsonl` (append-only, has
 3. Growth = sum(certainty x uniqueness) of eaten perspectives
 4. OPEN never acts. OPEN to PROVED / EXACT needs a Judge line.
 5. `python3 HIVE verify` — recompute every record hash and check the prev-hash chain (exit 1 on any break). A swarm that raises is logged OPEN and the cycle goes on.
+6. `python3 HIVE status`: each swarm's latest label, cycle, run time (ms) and the job it hands to the next cycle. Each swarm runs inside a time budget (`HIVE_SWARM_TIMEOUT`, default 10 s); an overrun is logged OPEN "timeout" and the cycle goes on.
 
 ## Locked
 TAU 0.3657693076046773, T s(11) 3.877083590023, A 0.7013071055461422 rad / 40.181937 deg, CONTACTS 14, CLOSURE 0.0, STONES 180, COIL k 0.1421385680931161, golden 137.50776, overlap 7.080230796557622
