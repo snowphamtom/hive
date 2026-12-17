@@ -20,9 +20,11 @@ All of these were run on 2026-12-15 CT from a scratch copy, and every one exited
 | Run one cycle (appends to `./hive_store.jsonl`) | `python3 HIVE cycle` | 0 |
 | Verify every record hash and the prev-hash chain | `python3 HIVE verify` | 0 |
 | Latest label, cycle, ms and handoff per swarm | `python3 HIVE status` | 0 |
+| Run order and same-cycle upstreams (DEPENDS) | `python3 HIVE graph` | 0 |
 | Syntax check | `python3 -m py_compile HIVE` | 0 |
 
 `python3 HIVE verify` exits 1 if any record or link is broken. Each swarm has a time budget (`HIVE_SWARM_TIMEOUT`, default 10 s); a swarm that overruns is logged OPEN "timeout" and the cycle goes on.
+A swarm whose upstream in `DEPENDS` did not land EXACT/PROVED/MEASURED is logged OPEN "upstream_failed" without running; a cycle in `DEPENDS` is refused. A swarm that raises is retried `HIVE_SWARM_RETRIES` times (default 1) with full-jitter backoff; timeouts are not retried. `graph` checked 2026-12-16 CT, exit 0.
 
 ## Before you commit
 1. In a scratch copy, run `python3 HIVE cycle && python3 HIVE verify`. Both should exit 0.
